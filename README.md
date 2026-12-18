@@ -9,7 +9,7 @@ Python · JavaScript · SQL | Ponta Grossa, PR — Brasil
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/goran-henrique-b74a25305/)
 [![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:goransuporte@gmail.com)
 
-[Português](#pt-br) · [English](#en) · [Tech stack](#tech-stack) · [Atividade / Activity](#activity)
+[Português](#sobre-mim) · [English](#about-me) · [Tech stack](#tecnologias--tech-stack) · [Atividade / Activity](#atividade-e-contato--activity--contact)
 
 </div>
 
